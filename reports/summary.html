@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Reporte k6 - Login</title>
+<style>
+ body{font-family:Segoe UI,Arial,sans-serif;margin:2em;background:#f6f8fa;color:#222}
+ h1{color:#7d64ff} table{border-collapse:collapse;background:#fff;box-shadow:0 1px 4px #0001}
+ td,th{border:1px solid #ddd;padding:.5em 1em;text-align:left} th{background:#7d64ff;color:#fff}
+ .ok{color:#1a7f37;font-weight:bold}.bad{color:#cf222e;font-weight:bold}
+</style></head><body>
+<h1>Reporte de Prueba de Carga - Login FakeStoreAPI</h1>
+<p><b>Total peticiones:</b> 1201 &nbsp; <b>RPS:</b> 19.85 &nbsp;
+   <b>% Errores HTTP:</b> <span class="ok">0.00%</span></p>
+<table>
+ <tr><th>Métrica</th><th>avg</th><th>min</th><th>med</th><th>p(90)</th><th>p(95)</th><th>max</th></tr>
+ <tr><td>http_req_duration (ms)</td>
+   <td>532.10</td><td>482.55</td>
+   <td>517.04</td><td>566.56</td>
+   <td>604.86</td><td>3114.78</td></tr>
+ <tr><td>login_duration (ms)</td>
+   <td>532.10</td><td>482.55</td>
+   <td>517.04</td><td>566.56</td>
+   <td>604.86</td><td>3114.78</td></tr>
+</table>
+<h2>Umbrales (Thresholds)</h2>
+<ul>
+ <li>http_req_duration p(95) &lt; 1500 ms</li>
+ <li>http_req_failed rate &lt; 3%</li>
+ <li>iterations &ge; 1000 (~20 TPS x 60s)</li>
+</ul>
+<p><i>Generado automáticamente por k6 handleSummary().</i></p>
+</body></html>

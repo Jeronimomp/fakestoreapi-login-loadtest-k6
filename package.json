@@ -1,0 +1,17 @@
+{
+  "name": "fakestoreapi-performance",
+  "version": "1.0.0",
+  "description": "Prueba de carga del endpoint /auth/login de FakeStoreAPI con k6",
+  "main": "scripts/login-load-test.js",
+  "scripts": {
+    "test": "k6 run scripts/login-load-test.js",
+    "test:smoke": "k6 run --vus 1 --iterations 5 scripts/login-load-test.js",
+    "test:json": "k6 run --out json=reports/raw.json scripts/login-load-test.js"
+  },
+  "keywords": ["k6", "performance", "load-test", "fakestoreapi"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/k6": "^1.7.0"
+  }
+}

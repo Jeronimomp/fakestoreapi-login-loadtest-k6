@@ -1,0 +1,66 @@
+# =============================================================================
+# .gitignore - Proyecto k6 (FakestoreApiPerformance)
+# =============================================================================
+
+# --- Node / npm ---------------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.yarn/
+.pnp.*
+
+# --- Logs y archivos temporales ----------------------------------------------
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.pid
+*.seed
+
+# --- k6: salidas crudas y artefactos pesados ---------------------------------
+# Se versionan los reportes resumen (summary.html / summary.json) porque son
+# insumo del ejercicio. Se ignoran los archivos crudos generados con --out.
+reports/raw.json
+reports/raw.csv
+reports/*.ndjson
+results/
+*.k6.json
+k6-output.*
+
+# --- IDEs y editores ---------------------------------------------------------
+.idea/
+.vscode/
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --- Sistemas operativos -----------------------------------------------------
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# --- Variables de entorno / credenciales (NUNCA subir) -----------------------
+.env
+.env.*
+!.env.example
+secrets.json
+*.pem
+*.key
